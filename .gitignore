@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Azure Functions
+.local.settings.json
+bin/
+obj/
+
+# Terraform
+terraform/.terraform/
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+.local.settings.json
+local.settings.json
+.env
+
