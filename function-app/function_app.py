@@ -72,7 +72,7 @@ def process_pdf(inputblob: func.InputStream):
     logging.info("Document classified as: %s", doc_type)
 
     # ---- Output path ----
-    output_name = f"{folder}/{output_name}.json"
+    output_name = f"{folder}/{output_name}"
 
     # ---- Save to Blob ----
     blob_service_client = BlobServiceClient.from_connection_string(storage_connection)
